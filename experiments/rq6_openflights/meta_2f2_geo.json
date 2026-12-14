@@ -1,0 +1,34 @@
+{
+ "tag": "2f2_geo",
+ "model": "geo",
+ "sha0": "2f2bd0d",
+ "sha1": "3acb1aa",
+ "attrs": [
+  "s_name",
+  "s_city",
+  "s_country",
+  "s_alt",
+  "s_utc",
+  "s_dst",
+  "d_name",
+  "d_city",
+  "d_country",
+  "d_alt",
+  "d_utc",
+  "d_dst"
+ ],
+ "live": [
+  "name",
+  "city",
+  "country",
+  "alt",
+  "utc",
+  "dst"
+ ],
+ "rows": 34126,
+ "survival": {
+  "3acb1aa": 72,
+  "74e71d2": 88,
+  "e3bc6de": 28
+ }
+}
