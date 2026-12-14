@@ -52,7 +52,7 @@ experiments/          Python suite (stdlib only, except the FD mining of RQ6)
   rq5_robust.py         RQ5: robustness to mis-estimated hotness (noise,
                         inversion, and one-sided under-/overestimation
                         corruption models; no database needed).
-  mini_study.py         Introduction mini-study (Fig. 7): whole-workload update
+  mini_study.py         Introduction mini-study (Fig. 4): whole-workload update
                         cost of two decompositions D1 vs D2 (requires MySQL).
   revision/             Additional offline analyses (Secs. 3.4, 4, 5.4, 5.7): sizes of
                         determinant classes, Example D.1, optimality beyond the
@@ -65,8 +65,8 @@ experiments/          Python suite (stdlib only, except the FD mining of RQ6)
                         OpenFlights repository; the measured replays regenerate
                         the figures offline. See its README.
   e2e_tane.py           FD mining over snapshots (TANE; used by rq6_openflights/).
-  alg2/                 The experiments with UFNF = Algorithm 2 (Tables 1-5,
-                        Figures 2, 3, 5, 6). See its README.
+  alg2/                 The experiments with UFNF = Algorithm 2 (Tables 1-4 and 6,
+                        Figures 2, 3, 7, 8). See its README.
   e2e_tpch/             TPC-H order lifecycle and its update timing (used by
                         alg2/rq6_tpch.py).
   e2e_modes.py          Update modes from consecutive snapshots (used by e2e_tpch/).

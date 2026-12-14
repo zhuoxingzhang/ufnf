@@ -14,7 +14,7 @@ the RQ2 workload: skew `p` in {0.2, 0.5, 1.0}, seeds 0-9, that is, 30 hotness ma
 | `heuristic.py` | Sec. 4 (When can UFNF help?), RQ2 (Scope) | the designer's check on the 110 cases at `p = 0.5` | 20 cases in BCNF, UFNF lowers the maximum in 23, the check flags 31 |
 | `maxtot_all.py` | RQ2 (Maximum versus total) | maximum and total level of UFNF and iConf on all 330 cases | total of UFNF lower in 182 cases, higher in 4 (all at `p = 1`) |
 | `mintotal.py` | RQ2 (Maximum versus total) | designs of minimum total level, by branch and bound over the critical schemata | UFNF attains the minimum total in 147 of 150 cases on the five small benchmarks |
-| `rescale.py`, `renumber_cases.py` | RQ5 (Re-numbering of levels), Table 5 | UFNF designs from re-numbered levels, evaluated under the true levels (means, and per-case values) | the maximum changes in 26 of 770 cases |
+| `rescale.py`, `renumber_cases.py` | RQ5 (Re-numbering of levels), Table 6 | UFNF designs from re-numbered levels, evaluated under the true levels (means, and per-case values) | the maximum changes in 26 of 770 cases |
 | `ties_variants.py`, `ties_ufnf_only.py` | Sec. 4 (Ties) | effect of finer tie rules on the designs of UFNF and iConf | the maximum of UFNF changes in none of the 330 cases |
 
 ```bash

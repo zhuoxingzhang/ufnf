@@ -14,9 +14,9 @@ and `../e2e_tpch/`. MySQL is reached through `MYSQL_BIN`, `MYSQL_USER` and `MYSQ
 | Fig. 2a, b (RQ3) | `python rq3_ctrl_alg2.py`, with `--wall` for the MySQL times |
 | Fig. 2c, d (RQ3) | `python rq3_tpch_scale.py export`, `distinct`, `pick`, `tuples`, `time`, `report` |
 | Tab. 2 (RQ3, queries) | `python rq3_query_alg2.py plan`, `build`; `python rq3_query_cost.py plan`, `pick`, `build`, `run`, `report` |
-| Fig. 5 (RQ4) | `python use_alg2.py ../rq4.py 50 DATASET` |
-| Fig. 6 (RQ5) | `python use_alg2.py ../rq5_robust.py` |
-| Tab. 5 (re-numbering) | `python use_alg2.py ../revision/renumber_cases.py` |
+| Fig. 7 (RQ4) | `python use_alg2.py ../rq4.py 50 DATASET` |
+| Fig. 8 (RQ5) | `python use_alg2.py ../rq5_robust.py` |
+| Tab. 6 (re-numbering) | `python use_alg2.py ../revision/renumber_cases.py` |
 | Tab. 3, Fig. 3a (RQ6, OpenFlights) | `python rq6_alg2.py designs TAG`, `build TAG`, `trigger TAG trig`; all later edits: `python rq6_all_edits.py dry TAG`, `run TAG`, `report FILE ...` |
 | Fig. 3b (RQ6, TPC-H) | `python rq6_tpch.py export`, `count`, `hot`, `gen`, `build`, `check`, `run` |
 | Tab. 4 (RQ7) | `python rq7_cert.py NAME` for each FD set of `sets24.py`, `python rq7_exact.py NAME:P:SEED ...`, `python rq7_relay.py`, `python rq7_failtime.py NAME ...`, then `python rq7_report.py` |
